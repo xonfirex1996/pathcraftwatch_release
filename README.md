@@ -1,0 +1,64 @@
+# Path Craft Watch
+
+**Arma, arranca y explora**
+
+Comienza el viaje en un Chevelet Corasa sin puertas. Recorre la carretera, busca repuestos y combina las piezas de nueve vehículos para mantener el tuyo en marcha. Puedes compartir la partida con hasta siete personas más.
+
+## Descargar y jugar en Windows x64
+
+1. Descarga [PathCraftWatch-Windows-x64.zip](https://github.com/xonfirex1996/pathcraftwatch_release/releases/latest/download/PathCraftWatch-Windows-x64.zip) desde la [última publicación](https://github.com/xonfirex1996/pathcraftwatch_release/releases/latest).
+2. Extrae el ZIP completo en una carpeta con permiso de escritura. Conserva juntos el ejecutable, el PCK, el actualizador, la carpeta **radio** y los créditos.
+3. Inicia **PathCraftWatch.exe** y elige **Nuevo viaje**. Puedes escribir una semilla para repetir el recorrido.
+
+El juego usa Vulkan. La primera carga puede tardar mientras se preparan los recursos gráficos. Si necesitas mejorar el rendimiento, abre **Configuración → Gráficos**.
+
+## Vehículos y motores
+
+Chevelet Corasa · Tupra Tigre · Misan B17 · Telas X · Sasuki Shift · Fiado 700 · Adio BB · Pugati Byron · Sasuki Naruti
+
+Con su motor de serie, cada auto conserva su velocidad máxima. Cuando instalas el motor de otro modelo, la máxima se limita al **70 % de la velocidad del donante**. El W16 del Pugati Byron pasa de 407 km/h a 284,9 km/h en un Sasuki Naruti. El turbo y el nitro mejoran la aceleración dentro de ese límite.
+
+## Repostar
+
+Los precios cambian de una estación a otra. Lee el valor en pesos chilenos por litro sobre cada manguera. La cantidad disponible y el máximo que puedes pagar aparecen antes de comprar.
+
+1. Aparca cerca del surtidor, apaga el motor y baja. Apunta al surtidor y pulsa **E**. Elige con el ratón, las flechas y **Enter** o los números **1 a 4**.
+2. Lleva la manguera a la tapa lateral sobre la rueda trasera y pulsa **E**. Vuelve a pulsar **E** para detener la carga. **R** devuelve la manguera. Solo pagas lo que entra.
+3. Para llenar un bidón, sostenlo al elegir la manguera. Para verter su contenido, pulsa **E** frente a la tapa del auto. El bidón de salida lleva 10 L de 93. En la ruta puedes encontrar bidones de las cuatro clases con cantidades distintas.
+
+Mira el motor para ver qué pide y qué llevas en el depósito. Mantén **C** para consultar cómo afecta la mezcla al rendimiento.
+
+- El Corasa, el B17, el Fiado 700 y el Naruti recomiendan 93. El Tigre y el Shift piden 95. El Adio BB pide 97. Todos admiten las tres gasolinas y calculan la mezcla según los litros de cada una.
+- El W16 del Byron solo funciona con diésel, incluso si lo montas en otro vehículo. Si queda gasolina, devuelve la manguera, apunta a la tapa junto al surtidor y pulsa **X** para vaciar. El combustible drenado se pierde.
+- El Telas X es eléctrico. Busca un cargador o cambia la batería de tracción.
+
+## Primeros kilómetros
+
+- Instala la batería y reposta antes de salir. Para trasladar un motor de combustión, apaga el auto, abre el compartimento y mantén **R** sobre el motor. Llévalo hasta el otro vano abierto y pulsa **E**. En el Fiado 700 y el Pugati Byron está atrás. El Telas X tiene un motor eléctrico fijo.
+- Acércate al asiento y pulsa **T** para subir. Con **F** enciendes el vehículo y con **Espacio** sueltas o pones el freno de mano.
+- Acelera con **W**, frena con **S** y gira con **A** y **D**. **Mayús** sube de marcha, **Ctrl** reduce y **M** deja la caja en neutro. Con el auto detenido, **R** alterna entre primera y reversa.
+- Pulsa **L** para alternar las luces. En las cuestas, elige una marcha baja antes de la bajada. Con la semilla `112358`, cerca del km 3,8 encontrarás el túnel Los Cóndores de 976 metros.
+- **C** cambia la cámara. Mantén el botón derecho para mirar alrededor en tercera persona. **E** te permite bajar, incluso en movimiento.
+- A pie, apunta a una pieza y sigue las indicaciones en pantalla. En un taller, estaciona en la bahía y usa el terminal para elegir un servicio y ver su precio.
+- Para empujar un vehículo atascado, suelta el freno de mano, baja y mantén **F** contra la carrocería. Si instalaste nitro, mantén **N** al acelerar y repón la carga con una botella al detenerte. Tómala, apunta al auto y pulsa **E**.
+- Si llegas a 10 puntos de descanso puedes sufrir microsueños. Busca una cama, apunta al colchón y pulsa **E**. Elige de una a doce horas y revisa la hora de despertar antes de confirmar. En multijugador, el reloj avanza para todos.
+- Con **9** abres la radio. Pega un enlace de YouTube o selecciona **Mi música** para cargar archivos MP3, Ogg Vorbis o WAV. Al iniciar la canción vuelves al juego. Pulsa **9** para ajustar la mezcla y **Esc** para cerrar los controles.
+- El video solo se muestra en el tablero. La música continúa en segundo plano. Pega una lista para seguir su orden o usa **Añadir** para armar la cola del auto. La mezcla automática de una canción depende de lo que ofrezca la fuente.
+- Cada oyente activa YouTube en su equipo y necesita Internet. Usa contenido que tengas permiso para reproducir. Algunos enlaces públicos pueden dejar de funcionar o tener restricciones. La partida comparte identificadores y tiempos de reproducción. Los archivos personales se quedan en cada equipo.
+- Guarda con **F5** y consulta o cambia las teclas en **Configuración → Controles**.
+
+## Compartir una partida
+
+Abre **Multijugador** desde el inicio o desde la pausa de tu viaje. Elige **Abrir a LAN** o **Abrir por Internet**. El anfitrión debe permanecer conectado. Todos necesitan la misma versión.
+
+En LAN, elige la sala detectada. Para jugar por Internet, comparte el código en privado. Contiene la dirección IP y el puerto. Envía la contraseña por separado. El puerto predeterminado del juego es UDP 27419. El buscador local usa UDP 27418.
+
+Si el router impide el acceso, el anfitrión puede comprobar el diagnóstico de UPnP o configurar el reenvío del puerto del juego. Con CGNAT puede ser necesario cambiar de anfitrión. Elige una contraseña exclusiva y comparte la sala con personas de confianza.
+
+## Actualizar
+
+Desde el menú principal, abre **Versión**. Cuando aparezca una versión posterior, elige **Descargar actualización** y después **Instalar y reiniciar**. Se comprueban la firma de la publicación y el contenido del ZIP antes de instalar. Los guardados y la configuración se conservan en el perfil de Windows.
+
+## Créditos
+
+El ZIP incluye los avisos del motor, la música, el personaje, sus animaciones y los componentes de la radio. El reproductor integra [yt-dlp](https://github.com/yt-dlp/yt-dlp) y utiliza [Node.js](https://nodejs.org/) y un ejecutable independiente de [FFmpeg](https://ffmpeg.org/). Las [fuentes y las instrucciones para compilar FFmpeg 9.1](https://github.com/xonfirex1996/pathcraftwatch_release/releases/download/v0.1.0/FFmpeg-9.1-Windows-x64-source.zip) se ofrecen por separado. Para jugar basta con el ZIP de Windows.
