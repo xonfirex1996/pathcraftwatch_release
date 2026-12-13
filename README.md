@@ -2,7 +2,7 @@
 
 **Arma, arranca y explora**
 
-Comienza el viaje en un Chevelet Corasa sin puertas. Recorre la carretera, busca repuestos y combina las piezas de nueve vehículos para mantener el tuyo en marcha. Puedes compartir la partida con hasta siete personas más.
+Comienza el viaje en un Chevelet Corasa sin puertas. Recorre la carretera, busca repuestos y combina las piezas de trece vehículos para mantener el tuyo en marcha. Puedes compartir la partida con hasta siete personas más.
 
 ## Descargar y jugar en Windows x64
 
@@ -14,7 +14,7 @@ El juego usa Vulkan. La primera carga puede tardar mientras se preparan los recu
 
 ## Vehículos y motores
 
-Chevelet Corasa · Tupra Tigre · Misan B17 · Telas X · Sasuki Shift · Fiado 700 · Adio BB · Pugati Byron · Sasuki Naruti
+Chevelet Corasa · Tupra Tigre · Misan B17 · Telas X · Sasuki Shift · Fiado 700 · Adio BB · Pugati Byron · Sasuki Naruti · Lambergamber Rat · MBV H149 · Vodkawigen Bitle · Mansobishi Mirame
 
 Con su motor de serie, cada auto conserva su velocidad máxima. Cuando instalas el motor de otro modelo, la máxima se limita al **70 % de la velocidad del donante**. El W16 del Pugati Byron pasa de 407 km/h a 284,9 km/h en un Sasuki Naruti. El turbo y el nitro mejoran la aceleración dentro de ese límite.
 
@@ -34,7 +34,7 @@ Mira el motor para ver qué pide y qué llevas en el depósito. Mantén **C** pa
 
 ## Primeros kilómetros
 
-- Instala la batería y reposta antes de salir. Para trasladar un motor de combustión, apaga el auto, abre el compartimento y mantén **R** sobre el motor. Llévalo hasta el otro vano abierto y pulsa **E**. En el Fiado 700 y el Pugati Byron está atrás. El Telas X tiene un motor eléctrico fijo.
+- Instala la batería y reposta antes de salir. Puedes retirar piezas con el motor en marcha. Para trasladar un motor de combustión, abre el compartimento y mantén **R** sobre el motor. El auto se apagará al retirarlo. Apaga el auto receptor, abre su vano y pulsa **E** para instalarlo. En el Fiado 700 y el Pugati Byron está atrás. El Telas X tiene un motor eléctrico fijo.
 - Acércate al asiento y pulsa **T** para subir. Con **F** enciendes el vehículo y con **Espacio** sueltas o pones el freno de mano.
 - Acelera con **W**, frena con **S** y gira con **A** y **D**. **Mayús** sube de marcha, **Ctrl** reduce y **M** deja la caja en neutro. Con el auto detenido, **R** alterna entre primera y reversa.
 - Pulsa **L** para alternar las luces. En las cuestas, elige una marcha baja antes de la bajada. Con la semilla `112358`, cerca del km 3,8 encontrarás el túnel Los Cóndores de 976 metros.
@@ -61,4 +61,4 @@ Desde el menú principal, abre **Versión**. Cuando aparezca una versión poster
 
 ## Créditos
 
-El ZIP incluye los avisos del motor, la música, el personaje, sus animaciones y los componentes de la radio. El reproductor integra [yt-dlp](https://github.com/yt-dlp/yt-dlp) y utiliza [Node.js](https://nodejs.org/) y un ejecutable independiente de [FFmpeg](https://ffmpeg.org/). Las [fuentes y las instrucciones para compilar FFmpeg 9.1](https://github.com/xonfirex1996/pathcraftwatch_release/releases/download/v0.1.0/FFmpeg-9.1-Windows-x64-source.zip) se ofrecen por separado. Para jugar basta con el ZIP de Windows.
+El ZIP incluye los avisos del motor, la música, el personaje, sus animaciones y los componentes de la radio. El reproductor integra [yt-dlp](https://github.com/yt-dlp/yt-dlp) y utiliza [Node.js](https://nodejs.org/) y un ejecutable independiente de [FFmpeg](https://ffmpeg.org/). Las [fuentes y las instrucciones para compilar FFmpeg 9.1](https://github.com/xonfirex1996/pathcraftwatch_release/releases/download/v0.2.0/FFmpeg-9.1-Windows-x64-source.zip) se ofrecen por separado. Para jugar basta con el ZIP de Windows.
