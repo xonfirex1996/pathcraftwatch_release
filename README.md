@@ -18,6 +18,12 @@ Chevelet Corasa · Tupra Tigre · Misan B17 · Telas X · Sasuki Shift · Fiado 
 
 Con su motor de serie, cada auto conserva su velocidad máxima. Cuando instalas el motor de otro modelo, la máxima se limita al **70 % de la velocidad del donante**. El W16 del Pugati Byron pasa de 407 km/h a 284,9 km/h en un Sasuki Naruti. El turbo y el nitro mejoran la aceleración dentro de ese límite.
 
+## Baterías
+
+Al inspeccionar una batería de 12 V, verás su capacidad en Ah y la carga que le queda. Hay ocho tamaños entre 35 y 95 Ah. Con las mismas luces encendidas, una batería de más Ah tarda más en agotarse. Basta con un 1 % para arrancar. Si está vacía, sostenla cerca de otra batería instalada con carga y pulsa **F** para transferir energía.
+
+El Telas X usa una batería auxiliar de 12 V y un paquete de tracción intercambiable de 90 o 100 kWh. Su motor eléctrico es fijo.
+
 ## Repostar
 
 Los precios cambian de una estación a otra. Lee el valor en pesos chilenos por litro sobre cada manguera. La cantidad disponible y el máximo que puedes pagar aparecen antes de comprar.
@@ -61,4 +67,4 @@ Desde el menú principal, abre **Versión**. Cuando aparezca una versión poster
 
 ## Créditos
 
-El ZIP incluye los avisos del motor, la música, el personaje, sus animaciones y los componentes de la radio. El reproductor integra [yt-dlp](https://github.com/yt-dlp/yt-dlp) y utiliza [Node.js](https://nodejs.org/) y un ejecutable independiente de [FFmpeg](https://ffmpeg.org/). Las [fuentes y las instrucciones para compilar FFmpeg 9.1](https://github.com/xonfirex1996/pathcraftwatch_release/releases/download/v0.2.0/FFmpeg-9.1-Windows-x64-source.zip) se ofrecen por separado. Para jugar basta con el ZIP de Windows.
+El ZIP incluye los avisos del motor, la música, el personaje, sus animaciones y los componentes de la radio. El reproductor integra [yt-dlp](https://github.com/yt-dlp/yt-dlp) y utiliza [Node.js](https://nodejs.org/) y un ejecutable independiente de [FFmpeg](https://ffmpeg.org/). Las [fuentes y las instrucciones para compilar FFmpeg 9.1](https://github.com/xonfirex1996/pathcraftwatch_release/releases/download/v0.2.1/FFmpeg-9.1-Windows-x64-source.zip) se ofrecen por separado. Para jugar basta con el ZIP de Windows.
