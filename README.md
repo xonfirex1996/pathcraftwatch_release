@@ -12,6 +12,14 @@ Comienza el viaje en un Chevelet Corasa sin puertas. Recorre la carretera, busca
 
 El juego usa Vulkan. La primera carga puede tardar mientras se preparan los recursos gráficos. Si necesitas mejorar el rendimiento, abre **Configuración → Gráficos**.
 
+## Novedades de la versión 0.3.0
+
+- Las carrocerías de los trece autos tienen reflejos más uniformes. Se revisaron los marcos de las puertas, los interiores, los retrovisores y los bajos. Los vidrios se ensucian con el auto y pueden romperse en la zona de un choque. El taller permite reponerlos.
+- Cada taller ofrece una selección de servicios y precios. Entre los servicios de personalización encontrarás 31 alerones. Se pintan con el portón y lo acompañan si lo cambias de auto.
+- La radio incluye diez emisoras por país en nueve países. Pulsa **9** o **LB + Y** desde un asiento. Puedes cerrar el panel sin interrumpir la música.
+- Antes de conducir, pulsa **B** para abrocharte el cinturón. Si un ocupante pierde el conocimiento, un compañero puede usar un botiquín para reanimarlo.
+- Para jugar en red, todos los participantes deben instalar la misma versión del juego.
+
 ## Vehículos y motores
 
 Chevelet Corasa · Tupra Tigre · Misan B17 · Telas X · Sasuki Shift · Fiado 700 · Adio BB · Pugati Byron · Sasuki Naruti · Lambergamber Rat · MBV H149 · Vodkawigen Bitle · Mansobishi Mirame
@@ -45,12 +53,13 @@ Mira el motor para ver qué pide y qué llevas en el depósito. Mantén **C** pa
 - Acelera con **W**, frena con **S** y gira con **A** y **D**. **Mayús** sube de marcha, **Ctrl** reduce y **M** deja la caja en neutro. Con el auto detenido, **R** alterna entre primera y reversa.
 - Pulsa **L** para alternar las luces. En las cuestas, elige una marcha baja antes de la bajada. Con la semilla `112358`, cerca del km 3,8 encontrarás el túnel Los Cóndores de 976 metros.
 - **C** cambia la cámara. Mantén el botón derecho para mirar alrededor en tercera persona. **E** te permite bajar, incluso en movimiento.
-- A pie, apunta a una pieza y sigue las indicaciones en pantalla. En un taller, estaciona en la bahía y usa el terminal para elegir un servicio y ver su precio.
+- A pie, apunta a una pieza y sigue las indicaciones en pantalla. En un taller, estaciona en la bahía y usa el tótem para ver los servicios y sus precios. Varían según el taller. En los de personalización puedes instalar uno de los 31 alerones.
 - Para empujar un vehículo atascado, suelta el freno de mano, baja y mantén **F** contra la carrocería. Si instalaste nitro, mantén **N** al acelerar y repón la carga con una botella al detenerte. Tómala, apunta al auto y pulsa **E**.
 - Si llegas a 10 puntos de descanso puedes sufrir microsueños. Busca una cama, apunta al colchón y pulsa **E**. Elige de una a doce horas y revisa la hora de despertar antes de confirmar. En multijugador, el reloj avanza para todos.
-- Con **9** abres la radio. Pega un enlace de YouTube o selecciona **Mi música** para cargar archivos MP3, Ogg Vorbis o WAV. Al iniciar la canción vuelves al juego. Pulsa **9** para ajustar la mezcla y **Esc** para cerrar los controles.
+- Abre la radio con **9** o **LB + Y**. En **Cambiar país** elige Chile, Argentina, Colombia, Venezuela, Uruguay, México, España, Perú o Bolivia. Cada país ofrece diez emisoras. **Anterior** y **Siguiente** recorren el dial. Con **Esc** o **B** vuelves al juego y sigues escuchando.
+- En **Enlace o USB** puedes pegar un enlace de YouTube o abrir archivos MP3, Ogg Vorbis o WAV. Al iniciar la canción vuelves al juego. Pulsa **9** para ajustar volumen, alcance y graves.
 - El video solo se muestra en el tablero. La música continúa en segundo plano. Pega una lista para seguir su orden o usa **Añadir** para armar la cola del auto. La mezcla automática de una canción depende de lo que ofrezca la fuente.
-- Cada oyente activa YouTube en su equipo y necesita Internet. Usa contenido que tengas permiso para reproducir. Algunos enlaces públicos pueden dejar de funcionar o tener restricciones. La partida comparte identificadores y tiempos de reproducción. Los archivos personales se quedan en cada equipo.
+- Para escuchar radio en vivo o YouTube, cada oyente debe activar el audio en línea en su equipo y tener conexión a internet. Usa contenido que tengas permiso para reproducir. Algunos enlaces públicos pueden dejar de funcionar o tener restricciones. La partida comparte identificadores y tiempos de reproducción. Los archivos personales se quedan en cada equipo.
 - Guarda con **F5** y consulta o cambia las teclas en **Configuración → Controles**.
 
 ## Compartir una partida
@@ -67,4 +76,4 @@ Desde el menú principal, abre **Versión**. Cuando aparezca una versión poster
 
 ## Créditos
 
-El ZIP incluye los avisos del motor, la música, el personaje, sus animaciones y los componentes de la radio. El reproductor integra [yt-dlp](https://github.com/yt-dlp/yt-dlp) y utiliza [Node.js](https://nodejs.org/) y un ejecutable independiente de [FFmpeg](https://ffmpeg.org/). Las [fuentes y las instrucciones para compilar FFmpeg 9.1](https://github.com/xonfirex1996/pathcraftwatch_release/releases/download/v0.2.1/FFmpeg-9.1-Windows-x64-source.zip) se ofrecen por separado. Para jugar basta con el ZIP de Windows.
+El ZIP incluye los avisos del motor, la música, el personaje, sus animaciones y los componentes de la radio. El reproductor integra [yt-dlp](https://github.com/yt-dlp/yt-dlp) y utiliza [Node.js](https://nodejs.org/) y un ejecutable independiente de [FFmpeg](https://ffmpeg.org/). Las [fuentes y las instrucciones para compilar FFmpeg 9.1](https://github.com/xonfirex1996/pathcraftwatch_release/releases/download/v0.3.0/FFmpeg-9.1-Windows-x64-source.zip) se ofrecen por separado. Para jugar basta con el ZIP de Windows.
