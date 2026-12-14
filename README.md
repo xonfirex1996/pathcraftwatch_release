@@ -12,6 +12,12 @@ Comienza el viaje en un Chevelet Corasa sin puertas. Recorre la carretera, busca
 
 El juego usa Vulkan. La primera carga puede tardar mientras se preparan los recursos gráficos. Si necesitas mejorar el rendimiento, abre **Configuración → Gráficos**.
 
+## Novedades de la versión 0.4.1
+
+- El movimiento de los demás jugadores, sus vehículos y los objetos que llevan se ve más fluido. El juego ajusta la espera según la calidad de la conexión y compensa cortes breves.
+- Si la sala no responde al primer intento, el juego vuelve a conectar una vez. Al seleccionar una sala LAN abierta se borra cualquier contraseña de la sala anterior.
+- Si el puerto público está ocupado, el anfitrión intenta reservar otro mediante UPnP. Comparte el código que aparece en el menú de pausa tras abrir la sala. Si el router rechaza la solicitud, consulta allí las indicaciones de conexión manual.
+
 ## Novedades de la versión 0.4.0
 
 - Ahora puedes correr con **Mayús** llevando objetos. La resistencia se recupera al descansar. La velocidad empieza a bajar a partir de 100 kg. Si la pieza supera los 100 kg, un compañero puede situarse al otro lado, apuntarla y pulsar **E** para compartir el peso. Pulsa **E** otra vez para dejar de ayudar.
@@ -86,4 +92,4 @@ Desde el menú principal, abre **Versión**. Cuando aparezca una versión poster
 
 ## Créditos
 
-El ZIP incluye los avisos del motor, la música, el personaje, sus animaciones y los componentes de la radio. El reproductor integra [yt-dlp](https://github.com/yt-dlp/yt-dlp) y utiliza [Node.js](https://nodejs.org/) y un ejecutable independiente de [FFmpeg](https://ffmpeg.org/). Las [fuentes y las instrucciones para compilar FFmpeg 9.1](https://github.com/xonfirex1996/pathcraftwatch_release/releases/download/v0.4.0/FFmpeg-9.1-Windows-x64-source.zip) se ofrecen por separado. Para jugar basta con el ZIP de Windows.
+El ZIP incluye los avisos del motor, la música, el personaje, sus animaciones y los componentes de la radio. El reproductor integra [yt-dlp](https://github.com/yt-dlp/yt-dlp) y utiliza [Node.js](https://nodejs.org/) y un ejecutable independiente de [FFmpeg](https://ffmpeg.org/). Las [fuentes y las instrucciones para compilar FFmpeg 9.1](https://github.com/xonfirex1996/pathcraftwatch_release/releases/download/v0.4.1/FFmpeg-9.1-Windows-x64-source.zip) se ofrecen por separado. Para jugar basta con el ZIP de Windows.
