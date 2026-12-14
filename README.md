@@ -12,7 +12,17 @@ Comienza el viaje en un Chevelet Corasa sin puertas. Recorre la carretera, busca
 
 El juego usa Vulkan. La primera carga puede tardar mientras se preparan los recursos gráficos. Si necesitas mejorar el rendimiento, abre **Configuración → Gráficos**.
 
-## Novedades de la versión 0.3.0
+## Novedades de la versión 0.4.0
+
+- Ahora puedes correr con **Mayús** llevando objetos. La resistencia se recupera al descansar. La velocidad empieza a bajar a partir de 100 kg. Si la pieza supera los 100 kg, un compañero puede situarse al otro lado, apuntarla y pulsar **E** para compartir el peso. Pulsa **E** otra vez para dejar de ayudar.
+- Hay más botiquines y una nueva bebida, Pichulax. Devuelve hasta 30 puntos de agua y 20 de descanso. Usa **F** con la lata en la mano o **Y** después de seleccionarla en la barra.
+- En el Paso del Cóndor el asfalto da paso a una ruta de tierra con curvas y pendientes fuertes. El sonido de los motores y el efecto de los túneles también cambiaron.
+- Se ajustaron el movimiento de la cámara, el agarre de objetos y los cambios de marcha en red. Varias personas pueden empujar el mismo vehículo manteniendo **F**. Desde el asiento puedes abrir y cerrar la puerta con **G**.
+
+- El juego comprueba la integridad de los nuevos guardados y recurre a la copia anterior si detecta daños. Las partidas de las versiones anteriores siguen siendo compatibles.
+- Las costas, los lagos y los túneles requieren menos trabajo de generación. La introducción conserva la animación original con música y efectos nuevos.
+
+## Funciones de la edición independiente
 
 - Las carrocerías de los trece autos tienen reflejos más uniformes. Se revisaron los marcos de las puertas, los interiores, los retrovisores y los bajos. Los vidrios se ensucian con el auto y pueden romperse en la zona de un choque. El taller permite reponerlos.
 - Cada taller ofrece una selección de servicios y precios. Entre los servicios de personalización encontrarás 31 alerones. Se pintan con el portón y lo acompañan si lo cambias de auto.
@@ -55,7 +65,7 @@ Mira el motor para ver qué pide y qué llevas en el depósito. Mantén **C** pa
 - **C** cambia la cámara. Mantén el botón derecho para mirar alrededor en tercera persona. **E** te permite bajar, incluso en movimiento.
 - A pie, apunta a una pieza y sigue las indicaciones en pantalla. En un taller, estaciona en la bahía y usa el tótem para ver los servicios y sus precios. Varían según el taller. En los de personalización puedes instalar uno de los 31 alerones.
 - Para empujar un vehículo atascado, suelta el freno de mano, baja y mantén **F** contra la carrocería. Si instalaste nitro, mantén **N** al acelerar y repón la carga con una botella al detenerte. Tómala, apunta al auto y pulsa **E**.
-- Si llegas a 10 puntos de descanso puedes sufrir microsueños. Busca una cama, apunta al colchón y pulsa **E**. Elige de una a doce horas y revisa la hora de despertar antes de confirmar. En multijugador, el reloj avanza para todos.
+- Si llegas a 10 puntos de descanso puedes sufrir microsueños. Busca una cama, apunta al colchón y pulsa **E**. Elige de una a doce horas y revisa la hora de despertar antes de confirmar. En multijugador, todos deben aceptar el descanso para adelantar el reloj. Dormirse por agotamiento solo afecta al personaje cansado.
 - Abre la radio con **9** o **LB + Y**. En **Cambiar país** elige Chile, Argentina, Colombia, Venezuela, Uruguay, México, España, Perú o Bolivia. Cada país ofrece diez emisoras. **Anterior** y **Siguiente** recorren el dial. Con **Esc** o **B** vuelves al juego y sigues escuchando.
 - En **Enlace o USB** puedes pegar un enlace de YouTube o abrir archivos MP3, Ogg Vorbis o WAV. Al iniciar la canción vuelves al juego. Pulsa **9** para ajustar volumen, alcance y graves.
 - El video solo se muestra en el tablero. La música continúa en segundo plano. Pega una lista para seguir su orden o usa **Añadir** para armar la cola del auto. La mezcla automática de una canción depende de lo que ofrezca la fuente.
@@ -76,4 +86,4 @@ Desde el menú principal, abre **Versión**. Cuando aparezca una versión poster
 
 ## Créditos
 
-El ZIP incluye los avisos del motor, la música, el personaje, sus animaciones y los componentes de la radio. El reproductor integra [yt-dlp](https://github.com/yt-dlp/yt-dlp) y utiliza [Node.js](https://nodejs.org/) y un ejecutable independiente de [FFmpeg](https://ffmpeg.org/). Las [fuentes y las instrucciones para compilar FFmpeg 9.1](https://github.com/xonfirex1996/pathcraftwatch_release/releases/download/v0.3.0/FFmpeg-9.1-Windows-x64-source.zip) se ofrecen por separado. Para jugar basta con el ZIP de Windows.
+El ZIP incluye los avisos del motor, la música, el personaje, sus animaciones y los componentes de la radio. El reproductor integra [yt-dlp](https://github.com/yt-dlp/yt-dlp) y utiliza [Node.js](https://nodejs.org/) y un ejecutable independiente de [FFmpeg](https://ffmpeg.org/). Las [fuentes y las instrucciones para compilar FFmpeg 9.1](https://github.com/xonfirex1996/pathcraftwatch_release/releases/download/v0.4.0/FFmpeg-9.1-Windows-x64-source.zip) se ofrecen por separado. Para jugar basta con el ZIP de Windows.
