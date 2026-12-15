@@ -12,6 +12,16 @@ Comienza el viaje en un Chevelet Corasa sin puertas. Recorre la carretera, busca
 
 El juego usa Vulkan. La primera carga puede tardar mientras se preparan los recursos gráficos. Si necesitas mejorar el rendimiento, abre **Configuración → Gráficos**.
 
+## Novedades de la versión 0.4.2
+
+- El taller muestra todos los servicios del local y sus precios en una sola lista. Prueba la pintura en 3D, escribe colores HEX y guarda hasta ocho tonos propios. Elige entre 22 cláxones, con diez secuencias nuevas.
+- Un kit recupera el motor incluso con un 100 % de daño. Si el radiador necesita atención, la inspección lo indica. Puedes montar piezas con el motor encendido. Mantén **E** durante 1,5 segundos para retirarlas.
+- Las salas ofrecen seis plazas por defecto. Puedes elegir tu nombre, identificar a tus compañeros a distancia y, si eres anfitrión, expulsar jugadores desde la pausa. Se ajustaron las cámaras de los invitados y los retrovisores.
+- El Paso del Cóndor aparece con menos frecuencia y tiene una calzada más estrecha. Se ajustaron el agarre de los neumáticos, los cambios de marcha, la niebla y las colisiones en carretera.
+- Puedes llevar botiquines en la barra rápida. El personaje corre más rápido y consume comida y agua más despacio. Para descansar, busca una cama.
+
+Actualicen todos los participantes antes de jugar en red.
+
 ## Novedades de la versión 0.4.1
 
 - El movimiento de los demás jugadores, sus vehículos y los objetos que llevan se ve más fluido. El juego ajusta la espera según la calidad de la conexión y compensa cortes breves.
@@ -64,7 +74,7 @@ Mira el motor para ver qué pide y qué llevas en el depósito. Mantén **C** pa
 
 ## Primeros kilómetros
 
-- Instala la batería y reposta antes de salir. Puedes retirar piezas con el motor en marcha. Para trasladar un motor de combustión, abre el compartimento y mantén **R** sobre el motor. El auto se apagará al retirarlo. Apaga el auto receptor, abre su vano y pulsa **E** para instalarlo. En el Fiado 700 y el Pugati Byron está atrás. El Telas X tiene un motor eléctrico fijo.
+- Instala la batería y reposta antes de salir. Puedes retirar piezas con el motor en marcha. Para trasladar un motor de combustión, abre el compartimento y mantén **E** sobre el motor. El auto se apagará al retirarlo. Abre el vano del auto receptor y pulsa **E** para instalarlo. En el Fiado 700 y el Pugati Byron está atrás. El Telas X tiene un motor eléctrico fijo.
 - Acércate al asiento y pulsa **T** para subir. Con **F** enciendes el vehículo y con **Espacio** sueltas o pones el freno de mano.
 - Acelera con **W**, frena con **S** y gira con **A** y **D**. **Mayús** sube de marcha, **Ctrl** reduce y **M** deja la caja en neutro. Con el auto detenido, **R** alterna entre primera y reversa.
 - Pulsa **L** para alternar las luces. En las cuestas, elige una marcha baja antes de la bajada. Con la semilla `112358`, cerca del km 3,8 encontrarás el túnel Los Cóndores de 976 metros.
@@ -92,4 +102,4 @@ Desde el menú principal, abre **Versión**. Cuando aparezca una versión poster
 
 ## Créditos
 
-El ZIP incluye los avisos del motor, la música, el personaje, sus animaciones y los componentes de la radio. El reproductor integra [yt-dlp](https://github.com/yt-dlp/yt-dlp) y utiliza [Node.js](https://nodejs.org/) y un ejecutable independiente de [FFmpeg](https://ffmpeg.org/). Las [fuentes y las instrucciones para compilar FFmpeg 9.1](https://github.com/xonfirex1996/pathcraftwatch_release/releases/download/v0.4.1/FFmpeg-9.1-Windows-x64-source.zip) se ofrecen por separado. Para jugar basta con el ZIP de Windows.
+El ZIP incluye los avisos del motor, la música, el personaje, sus animaciones y los componentes de la radio. El reproductor integra [yt-dlp](https://github.com/yt-dlp/yt-dlp) y utiliza [Node.js](https://nodejs.org/) y un ejecutable independiente de [FFmpeg](https://ffmpeg.org/). Las [fuentes y las instrucciones para compilar FFmpeg 9.1](https://github.com/xonfirex1996/pathcraftwatch_release/releases/download/v0.4.2/FFmpeg-9.1-Windows-x64-source.zip) se ofrecen por separado. Para jugar basta con el ZIP de Windows.
