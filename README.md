@@ -12,6 +12,16 @@ Comienza el viaje en un Chevelet Corasa sin puertas. Recorre la carretera, busca
 
 El juego usa Vulkan. La primera carga puede tardar mientras se preparan los recursos gráficos. Si necesitas mejorar el rendimiento, abre **Configuración → Gráficos**.
 
+## Novedades de la versión 0.4.3
+
+- Abre **Personaje** para elegir tu nombre y combinar polera, pantalón, zapatillas y gorra. Puedes girar el modelo y acercarte. Los demás jugadores verán tu elección.
+- Recorre diez paisajes nuevos, desde el Valle de los Cerezos hasta la Ruta de los Cayos, con puentes, acantilados y ciudades en ruinas. Hay más lugares donde buscar suministros.
+- Mejoran la tracción, la dirección en bajada, las luces y la visibilidad de los focos por la noche. Pulsa **Z** al volante para activar las luces de emergencia. Mantén **Alt izquierdo** para usar el nitro.
+- Puedes intercambiar los asientos entre ambos lados y recuperar piezas atascadas. El descanso se agota en 22 horas de juego.
+- Se optimizaron el vestuario, la vegetación y la carga del terreno por sectores.
+
+Actualicen el juego en todos los equipos antes de compartir una partida. El puerto predeterminado sigue siendo UDP 27419.
+
 ## Novedades de la versión 0.4.2
 
 - El taller muestra todos los servicios del local y sus precios en una sola lista. Prueba la pintura en 3D, escribe colores HEX y guarda hasta ocho tonos propios. Elige entre 22 cláxones, con diez secuencias nuevas.
@@ -77,10 +87,10 @@ Mira el motor para ver qué pide y qué llevas en el depósito. Mantén **C** pa
 - Instala la batería y reposta antes de salir. Puedes retirar piezas con el motor en marcha. Para trasladar un motor de combustión, abre el compartimento y mantén **E** sobre el motor. El auto se apagará al retirarlo. Abre el vano del auto receptor y pulsa **E** para instalarlo. En el Fiado 700 y el Pugati Byron está atrás. El Telas X tiene un motor eléctrico fijo.
 - Acércate al asiento y pulsa **T** para subir. Con **F** enciendes el vehículo y con **Espacio** sueltas o pones el freno de mano.
 - Acelera con **W**, frena con **S** y gira con **A** y **D**. **Mayús** sube de marcha, **Ctrl** reduce y **M** deja la caja en neutro. Con el auto detenido, **R** alterna entre primera y reversa.
-- Pulsa **L** para alternar las luces. En las cuestas, elige una marcha baja antes de la bajada. Con la semilla `112358`, cerca del km 3,8 encontrarás el túnel Los Cóndores de 976 metros.
+- Pulsa **L** para alternar las luces y **Z** para encender o apagar las intermitentes de emergencia. En las cuestas, elige una marcha baja antes de la bajada. Con la semilla `112358`, cerca del km 3,8 encontrarás el túnel Los Cóndores de 976 metros.
 - **C** cambia la cámara. Mantén el botón derecho para mirar alrededor en tercera persona. **E** te permite bajar, incluso en movimiento.
 - A pie, apunta a una pieza y sigue las indicaciones en pantalla. En un taller, estaciona en la bahía y usa el tótem para ver los servicios y sus precios. Varían según el taller. En los de personalización puedes instalar uno de los 31 alerones.
-- Para empujar un vehículo atascado, suelta el freno de mano, baja y mantén **F** contra la carrocería. Si instalaste nitro, mantén **N** al acelerar y repón la carga con una botella al detenerte. Tómala, apunta al auto y pulsa **E**.
+- Para empujar un vehículo atascado, suelta el freno de mano, baja y mantén **F** contra la carrocería. Si instalaste nitro, mantén **Alt izquierdo** al acelerar y repón la carga con una botella al detenerte. Tómala, apunta al auto y pulsa **E**.
 - Si llegas a 10 puntos de descanso puedes sufrir microsueños. Busca una cama, apunta al colchón y pulsa **E**. Elige de una a doce horas y revisa la hora de despertar antes de confirmar. En multijugador, todos deben aceptar el descanso para adelantar el reloj. Dormirse por agotamiento solo afecta al personaje cansado.
 - Abre la radio con **9** o **LB + Y**. En **Cambiar país** elige Chile, Argentina, Colombia, Venezuela, Uruguay, México, España, Perú o Bolivia. Cada país ofrece diez emisoras. **Anterior** y **Siguiente** recorren el dial. Con **Esc** o **B** vuelves al juego y sigues escuchando.
 - En **Enlace o USB** puedes pegar un enlace de YouTube o abrir archivos MP3, Ogg Vorbis o WAV. Al iniciar la canción vuelves al juego. Pulsa **9** para ajustar volumen, alcance y graves.
@@ -102,4 +112,4 @@ Desde el menú principal, abre **Versión**. Cuando aparezca una versión poster
 
 ## Créditos
 
-El ZIP incluye los avisos del motor, la música, el personaje, sus animaciones y los componentes de la radio. El reproductor integra [yt-dlp](https://github.com/yt-dlp/yt-dlp) y utiliza [Node.js](https://nodejs.org/) y un ejecutable independiente de [FFmpeg](https://ffmpeg.org/). Las [fuentes y las instrucciones para compilar FFmpeg 9.1](https://github.com/xonfirex1996/pathcraftwatch_release/releases/download/v0.4.2/FFmpeg-9.1-Windows-x64-source.zip) se ofrecen por separado. Para jugar basta con el ZIP de Windows.
+El ZIP incluye los avisos del motor, la música, el personaje, sus animaciones y los componentes de la radio. El reproductor integra [yt-dlp](https://github.com/yt-dlp/yt-dlp) y utiliza [Node.js](https://nodejs.org/) y un ejecutable independiente de [FFmpeg](https://ffmpeg.org/). Las [fuentes y las instrucciones para compilar FFmpeg 9.1](https://github.com/xonfirex1996/pathcraftwatch_release/releases/download/v0.4.3/FFmpeg-9.1-Windows-x64-source.zip) se ofrecen por separado. Para jugar basta con el ZIP de Windows.
