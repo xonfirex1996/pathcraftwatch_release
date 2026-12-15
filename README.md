@@ -12,6 +12,16 @@ Comienza el viaje en un Chevelet Corasa sin puertas. Recorre la carretera, busca
 
 El juego usa Vulkan. La primera carga puede tardar mientras se preparan los recursos gráficos. Si necesitas mejorar el rendimiento, abre **Configuración → Gráficos**.
 
+## Novedades de la versión 0.4.5
+
+- Busca el afiche **Desafío** en las paradas. Pulsa **E** para ver el objetivo, la dificultad y el premio antes de aceptar.
+- Hay 1.389 variantes individuales y 40 cooperativas. En multijugador, dos o más personas pueden unirse al mismo afiche y elegir **En equipo**.
+- Túrnense al volante, viajen en caravana o compartan objetivos de reparación y provisiones. Los kilómetros solo cuentan para quien conduce.
+- El indicador de la izquierda muestra la meta común y tu aporte. Cada integrante debe cumplir su mínimo para que todos cobren el premio completo. Solo puedes cobrar una vez por afiche.
+- Si te desconectas conservas tu avance personal. Con un solo participante conectado, la misión de equipo queda en pausa.
+
+Actualicen todos los equipos antes de jugar juntos. El puerto sigue siendo UDP 27419.
+
 ## Novedades de la versión 0.4.4
 
 - Se suman seis vehículos a la ruta. Busca el Tor Factor L, el Poyata Naris, el Sasuki Nunuki, el camión Otimo Pain, el Chevelete Growshop y el Misan Earth.
@@ -124,4 +134,4 @@ Desde el menú principal, abre **Versión**. Cuando aparezca una versión poster
 
 ## Créditos
 
-El ZIP incluye los avisos del motor, la música, el personaje, sus animaciones y los componentes de la radio. El reproductor integra [yt-dlp](https://github.com/yt-dlp/yt-dlp) y utiliza [Node.js](https://nodejs.org/) y un ejecutable independiente de [FFmpeg](https://ffmpeg.org/). Las [fuentes y las instrucciones para compilar FFmpeg 9.1](https://github.com/xonfirex1996/pathcraftwatch_release/releases/download/v0.4.4/FFmpeg-9.1-Windows-x64-source.zip) se ofrecen por separado. Para jugar basta con el ZIP de Windows.
+El ZIP incluye los avisos del motor, la música, el personaje, sus animaciones y los componentes de la radio. El reproductor integra [yt-dlp](https://github.com/yt-dlp/yt-dlp) y utiliza [Node.js](https://nodejs.org/) y un ejecutable independiente de [FFmpeg](https://ffmpeg.org/). Las [fuentes y las instrucciones para compilar FFmpeg 9.1](https://github.com/xonfirex1996/pathcraftwatch_release/releases/download/v0.4.5/FFmpeg-9.1-Windows-x64-source.zip) se ofrecen por separado. Para jugar basta con el ZIP de Windows.
