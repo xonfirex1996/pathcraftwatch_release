@@ -2,7 +2,7 @@
 
 **Arma, arranca y explora**
 
-Comienza el viaje en un Chevelet Corasa sin puertas. Recorre la carretera, busca repuestos y combina las piezas de trece vehículos para mantener el tuyo en marcha. Puedes compartir la partida con hasta siete personas más.
+Comienza el viaje en un Chevelet Corasa sin puertas. Recorre la carretera, busca repuestos y combina las piezas de diecinueve vehículos para mantener el tuyo en marcha. Puedes compartir la partida con hasta siete personas más.
 
 ## Descargar y jugar en Windows x64
 
@@ -11,6 +11,18 @@ Comienza el viaje en un Chevelet Corasa sin puertas. Recorre la carretera, busca
 3. Inicia **PathCraftWatch.exe** y elige **Nuevo viaje**. Puedes escribir una semilla para repetir el recorrido.
 
 El juego usa Vulkan. La primera carga puede tardar mientras se preparan los recursos gráficos. Si necesitas mejorar el rendimiento, abre **Configuración → Gráficos**.
+
+## Novedades de la versión 0.4.4
+
+- Se suman seis vehículos a la ruta. Busca el Tor Factor L, el Poyata Naris, el Sasuki Nunuki, el camión Otimo Pain, el Chevelete Growshop y el Misan Earth.
+- El maletero muestra el peso recomendado y los espacios libres. Pulsa **Tab** con las manos vacías junto al maletero para ver la carga. Un motor ocupa dos espacios. El peso influye en la conducción.
+- En el taller encontrarás 25 diseños de pintura profesional. Los golpes fuertes desde 100 km/h pueden deformar la carrocería y desalinear las ruedas. Inspecciona la pieza y pulsa **R** para usar un kit si el daño es reparable.
+- El arranque depende del motor y su estado. Si está muy dañado, sigue el indicador para pulsar **F** varias veces. El Telas X incorpora asistencia de carril con **K**.
+- Usa **1–4** para sacar un producto y repite la tecla para guardarlo. Haz clic izquierdo para comer o beber.
+- Hay nuevas paradas en las cuestas, baches más profundos y lomos de toro más altos. Las noches son más oscuras. Cambia las luces con **L**.
+- Se renovaron los sonidos de motor, turbo y cambio de marcha. La radio en línea está activa por defecto y se puede desactivar.
+
+Actualicen todos los equipos antes de jugar juntos. Se mantiene el puerto UDP 27419.
 
 ## Novedades de la versión 0.4.3
 
@@ -50,7 +62,7 @@ Actualicen todos los participantes antes de jugar en red.
 
 ## Funciones de la edición independiente
 
-- Las carrocerías de los trece autos tienen reflejos más uniformes. Se revisaron los marcos de las puertas, los interiores, los retrovisores y los bajos. Los vidrios se ensucian con el auto y pueden romperse en la zona de un choque. El taller permite reponerlos.
+- Las carrocerías de los diecinueve autos tienen reflejos más uniformes. Se revisaron los marcos de las puertas, los interiores, los retrovisores y los bajos. Los vidrios se ensucian con el auto y pueden romperse en la zona de un choque. El taller permite reponerlos.
 - Cada taller ofrece una selección de servicios y precios. Entre los servicios de personalización encontrarás 31 alerones. Se pintan con el portón y lo acompañan si lo cambias de auto.
 - La radio incluye diez emisoras por país en nueve países. Pulsa **9** o **LB + Y** desde un asiento. Puedes cerrar el panel sin interrumpir la música.
 - Antes de conducir, pulsa **B** para abrocharte el cinturón. Si un ocupante pierde el conocimiento, un compañero puede usar un botiquín para reanimarlo.
@@ -58,7 +70,7 @@ Actualicen todos los participantes antes de jugar en red.
 
 ## Vehículos y motores
 
-Chevelet Corasa · Tupra Tigre · Misan B17 · Telas X · Sasuki Shift · Fiado 700 · Adio BB · Pugati Byron · Sasuki Naruti · Lambergamber Rat · MBV H149 · Vodkawigen Bitle · Mansobishi Mirame
+Chevelet Corasa · Tupra Tigre · Misan B17 · Telas X · Sasuki Shift · Fiado 700 · Adio BB · Pugati Byron · Sasuki Naruti · Lambergamber Rat · MBV H149 · Vodkawigen Bitle · Mansobishi Mirame · Tor Factor L · Poyata Naris · Sasuki Nunuki · Otimo Pain · Chevelete Growshop · Misan Earth
 
 Con su motor de serie, cada auto conserva su velocidad máxima. Cuando instalas el motor de otro modelo, la máxima se limita al **70 % de la velocidad del donante**. El W16 del Pugati Byron pasa de 407 km/h a 284,9 km/h en un Sasuki Naruti. El turbo y el nitro mejoran la aceleración dentro de ese límite.
 
@@ -95,7 +107,7 @@ Mira el motor para ver qué pide y qué llevas en el depósito. Mantén **C** pa
 - Abre la radio con **9** o **LB + Y**. En **Cambiar país** elige Chile, Argentina, Colombia, Venezuela, Uruguay, México, España, Perú o Bolivia. Cada país ofrece diez emisoras. **Anterior** y **Siguiente** recorren el dial. Con **Esc** o **B** vuelves al juego y sigues escuchando.
 - En **Enlace o USB** puedes pegar un enlace de YouTube o abrir archivos MP3, Ogg Vorbis o WAV. Al iniciar la canción vuelves al juego. Pulsa **9** para ajustar volumen, alcance y graves.
 - El video solo se muestra en el tablero. La música continúa en segundo plano. Pega una lista para seguir su orden o usa **Añadir** para armar la cola del auto. La mezcla automática de una canción depende de lo que ofrezca la fuente.
-- Para escuchar radio en vivo o YouTube, cada oyente debe activar el audio en línea en su equipo y tener conexión a internet. Usa contenido que tengas permiso para reproducir. Algunos enlaces públicos pueden dejar de funcionar o tener restricciones. La partida comparte identificadores y tiempos de reproducción. Los archivos personales se quedan en cada equipo.
+- En las ediciones con radio en vivo y YouTube, el audio en línea viene activado por defecto. Cada oyente necesita conexión a internet y puede desactivar la escucha en su equipo. Usa contenido que tengas permiso para reproducir. Algunos enlaces públicos pueden dejar de funcionar o tener restricciones. La partida comparte identificadores y tiempos de reproducción. Los archivos personales se quedan en cada equipo.
 - Guarda con **F5** y consulta o cambia las teclas en **Configuración → Controles**.
 
 ## Compartir una partida
@@ -112,4 +124,4 @@ Desde el menú principal, abre **Versión**. Cuando aparezca una versión poster
 
 ## Créditos
 
-El ZIP incluye los avisos del motor, la música, el personaje, sus animaciones y los componentes de la radio. El reproductor integra [yt-dlp](https://github.com/yt-dlp/yt-dlp) y utiliza [Node.js](https://nodejs.org/) y un ejecutable independiente de [FFmpeg](https://ffmpeg.org/). Las [fuentes y las instrucciones para compilar FFmpeg 9.1](https://github.com/xonfirex1996/pathcraftwatch_release/releases/download/v0.4.3/FFmpeg-9.1-Windows-x64-source.zip) se ofrecen por separado. Para jugar basta con el ZIP de Windows.
+El ZIP incluye los avisos del motor, la música, el personaje, sus animaciones y los componentes de la radio. El reproductor integra [yt-dlp](https://github.com/yt-dlp/yt-dlp) y utiliza [Node.js](https://nodejs.org/) y un ejecutable independiente de [FFmpeg](https://ffmpeg.org/). Las [fuentes y las instrucciones para compilar FFmpeg 9.1](https://github.com/xonfirex1996/pathcraftwatch_release/releases/download/v0.4.4/FFmpeg-9.1-Windows-x64-source.zip) se ofrecen por separado. Para jugar basta con el ZIP de Windows.
