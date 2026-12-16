@@ -12,6 +12,15 @@ Comienza el viaje en un Chevelet Corasa sin puertas. Recorre la carretera, busca
 
 El juego usa Vulkan. La primera carga puede tardar mientras se preparan los recursos gráficos. Si necesitas mejorar el rendimiento, abre **Configuración → Gráficos**.
 
+## Novedades de la versión 0.4.8
+
+- Cada puesto de la ruta tiene su propio botín. Busca pan en la panadería, piezas de distintos vehículos en repuestos y componentes en los dos bancos del taller. Las piezas sueltas se apoyan mejor sobre las tarimas.
+- Renovamos las animaciones al caminar, correr, saltar, recoger objetos, conducir, comer y beber. El personaje acompaña los giros del volante y ajusta las manos según el objeto. Prueba **/saludar** y **/bailar**.
+- En el auto, pulsa **G** para la puerta o mantenla para subir o bajar el vidrio de tu asiento. Cada fumador aporta humo a la cabina. Con dos fumadores se acumula el doble en las mismas condiciones. El humo sale por ventanillas abiertas, puertas ausentes y cristales rotos.
+- Las cajetillas alzheimerXL traen 20 unidades. La cerveza Chapita provoca cinco minutos de mareo y afecta el control del volante si conduces.
+
+Para jugar en grupo, actualicen el anfitrión y los invitados a la 0.4.8. Se mantienen los puertos UDP 27419 para jugar y 27418 para buscar partidas LAN.
+
 ## Novedades de la versión 0.4.7
 
 - Los viajes nuevos suman cinco paisajes. Explora las Dunas de Copiapó, el Escorial andino, el Salar de la Puna, el Palmar de Ocoa y el Bosque de lengas. Las partidas anteriores conservan su recorrido.
@@ -155,4 +164,4 @@ Desde el menú principal, abre **Versión**. Cuando aparezca una versión poster
 
 ## Créditos
 
-El ZIP incluye los avisos del motor, la música, el personaje, sus animaciones y los componentes de la radio. El reproductor integra [yt-dlp](https://github.com/yt-dlp/yt-dlp) y utiliza [Node.js](https://nodejs.org/) y un ejecutable independiente de [FFmpeg](https://ffmpeg.org/). Las [fuentes y las instrucciones para compilar FFmpeg 9.1](https://github.com/xonfirex1996/pathcraftwatch_release/releases/download/v0.4.7/FFmpeg-9.1-Windows-x64-source.zip) se ofrecen por separado. Para jugar basta con el ZIP de Windows.
+El ZIP incluye los avisos del motor, la música, el personaje, sus animaciones y los componentes de la radio. El reproductor integra [yt-dlp](https://github.com/yt-dlp/yt-dlp) y utiliza [Node.js](https://nodejs.org/) y un ejecutable independiente de [FFmpeg](https://ffmpeg.org/). Las [fuentes y las instrucciones para compilar FFmpeg 9.1](https://github.com/xonfirex1996/pathcraftwatch_release/releases/download/v0.4.8/FFmpeg-9.1-Windows-x64-source.zip) se ofrecen por separado. Para jugar basta con el ZIP de Windows.
