@@ -12,6 +12,17 @@ Comienza el viaje en un Chevelet Corasa sin puertas. Recorre la carretera, busca
 
 El juego usa Vulkan. La primera carga puede tardar mientras se preparan los recursos gráficos. Si necesitas mejorar el rendimiento, abre **Configuración → Gráficos**.
 
+## Novedades de la versión 0.4.7
+
+- Los viajes nuevos suman cinco paisajes. Explora las Dunas de Copiapó, el Escorial andino, el Salar de la Puna, el Palmar de Ocoa y el Bosque de lengas. Las partidas anteriores conservan su recorrido.
+- Manali-Leh alterna entre uno y dos carriles, con márgenes erosionados y zonas de cruce. Se renovaron la vegetación, la niebla y las paradas de la ruta, incluida la estación abandonada Zarnapec.
+- Los talleres independientes tienen dos naves con espacio para el camión. Puedes comprar con el vehículo detenido y el motor encendido. El comando **/taller** muestra el catálogo completo. Hay diez diseños nuevos de pintura profesional.
+- Se revisaron las carrocerías, los cristales y las luces del Factor L, Naris, Nunuki, Pain, Growshop y Earth. Al reparar el chasis con un kit también recuperas la alineación de las ruedas montadas.
+- Las vallas metálicas se abollan en el punto del impacto y los hitos reflectantes se concentran en las curvas y desniveles.
+- A pie, pulsa **F** para usar la linterna con las manos libres. Mantén **F** para empujar un vehículo. Durante un desmayo puedes abrir la consola con **F10** y usar **/revivir**. Morir cuesta hasta $1.000, según tu saldo.
+
+Anfitrión e invitados deben actualizar a la misma versión. Se mantienen los puertos UDP 27419 para jugar y 27418 para la búsqueda LAN.
+
 ## Novedades de la versión 0.4.6
 
 - Los socavones ocupan un solo carril y tienen entre 42 y 62 cm de profundidad. Algunos aparecen sin conos. Un golpe fuerte en el borde puede reventar una rueda y provocar un accidente.
@@ -144,4 +155,4 @@ Desde el menú principal, abre **Versión**. Cuando aparezca una versión poster
 
 ## Créditos
 
-El ZIP incluye los avisos del motor, la música, el personaje, sus animaciones y los componentes de la radio. El reproductor integra [yt-dlp](https://github.com/yt-dlp/yt-dlp) y utiliza [Node.js](https://nodejs.org/) y un ejecutable independiente de [FFmpeg](https://ffmpeg.org/). Las [fuentes y las instrucciones para compilar FFmpeg 9.1](https://github.com/xonfirex1996/pathcraftwatch_release/releases/download/v0.4.6/FFmpeg-9.1-Windows-x64-source.zip) se ofrecen por separado. Para jugar basta con el ZIP de Windows.
+El ZIP incluye los avisos del motor, la música, el personaje, sus animaciones y los componentes de la radio. El reproductor integra [yt-dlp](https://github.com/yt-dlp/yt-dlp) y utiliza [Node.js](https://nodejs.org/) y un ejecutable independiente de [FFmpeg](https://ffmpeg.org/). Las [fuentes y las instrucciones para compilar FFmpeg 9.1](https://github.com/xonfirex1996/pathcraftwatch_release/releases/download/v0.4.7/FFmpeg-9.1-Windows-x64-source.zip) se ofrecen por separado. Para jugar basta con el ZIP de Windows.
