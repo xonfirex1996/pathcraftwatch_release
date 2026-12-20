@@ -2,7 +2,7 @@
 
 **Arma, arranca y explora**
 
-Comienza el viaje en un Chevelet Corasa sin puertas. Recorre la carretera, busca repuestos y combina las piezas de diecinueve vehículos para mantener el tuyo en marcha. Puedes compartir la partida con hasta siete personas más.
+Comienza el viaje en un Chevelet Corasa sin puertas. Recorre la carretera, busca repuestos y combina las piezas de veinte vehículos para mantener el tuyo en marcha. Puedes compartir la partida con hasta siete personas más.
 
 ## Descargar y jugar en Windows x64
 
@@ -12,14 +12,24 @@ Comienza el viaje en un Chevelet Corasa sin puertas. Recorre la carretera, busca
 
 El juego usa Vulkan. La primera carga puede tardar mientras se preparan los recursos gráficos. Si necesitas mejorar el rendimiento, abre **Configuración → Gráficos**.
 
+## Novedades de la versión 0.5.1
+
+- Nuevos sonidos para los 20 vehículos. El sonido sigue al motor instalado, su estado y las mejoras del taller.
+- Menos trabajo de audio a distancia y de sincronización de piezas en multijugador.
+- Neones de color personalizable, parachoques, faldones y capós en el taller.
+- Mejores acabados del MBV PN4, nuevos asientos y ajustes en las animaciones del personaje.
+- Cuatro rutas difíciles se alternan con Manali-Leh. Encontrarás hielo en el Paso del Ventisquero, barro en la Huella Maderera, curvas ciegas en la Garganta de los Órganos y cambios de rasante en el Filo del Médano.
+
+**Para jugar juntos, el anfitrión y los invitados deben actualizar a la 0.5.1.** Se mantienen los puertos UDP 27419 y 27418.
+
+Actualiza desde **Versión** en el menú principal o descarga el ZIP de Windows x64 y extrae la carpeta completa. El archivo de fuentes de FFmpeg se ofrece por separado.
+
 ## Novedades de la versión 0.4.9
 
 - Todos los talleres permiten reparar el auto por dinero. Cada local ofrece una selección de mejoras de motor, aceleración, agarre, frenos y resistencia. Hay cuatro niveles y los precios varían entre talleres.
 - En choques fuertes, la carrocería puede deformarse desde los 80 km/h. Reparar el chasis también recupera la alineación de las ruedas.
 - En primera y tercera persona se amplía la vista de forma progresiva al superar los 100 km/h. El viento acompaña la velocidad. En individual, la cámara y el auto se mueven juntos entre pasos de física.
 - La generación del fondo marino se realiza en segundo plano. Cuando varios jugadores pasan por la misma parada, el anfitrión procesa su botín una sola vez por recorrido de carga.
-
-Para jugar en grupo, actualicen el anfitrión y los invitados a la 0.4.9. Se mantienen los puertos UDP 27419 para jugar y 27418 para buscar partidas LAN.
 
 ## Novedades de la versión 0.4.8
 
@@ -171,4 +181,4 @@ Desde el menú principal, abre **Versión**. Cuando aparezca una versión poster
 
 ## Créditos
 
-El ZIP incluye los avisos del motor, la música, el personaje, sus animaciones y los componentes de la radio. El reproductor integra [yt-dlp](https://github.com/yt-dlp/yt-dlp) y utiliza [Node.js](https://nodejs.org/) y un ejecutable independiente de [FFmpeg](https://ffmpeg.org/). Las [fuentes y las instrucciones para compilar FFmpeg 9.1](https://github.com/xonfirex1996/pathcraftwatch_release/releases/download/v0.4.9/FFmpeg-9.1-Windows-x64-source.zip) se ofrecen por separado. Para jugar basta con el ZIP de Windows.
+El ZIP incluye los avisos del motor, la música, el personaje, sus animaciones y los componentes de la radio. El reproductor integra [yt-dlp](https://github.com/yt-dlp/yt-dlp) y utiliza [Node.js](https://nodejs.org/) y un ejecutable independiente de [FFmpeg](https://ffmpeg.org/). Las [fuentes y las instrucciones para compilar FFmpeg 9.1](https://github.com/xonfirex1996/pathcraftwatch_release/releases/download/v0.5.1/FFmpeg-9.1-Windows-x64-source.zip) se ofrecen por separado. Para jugar basta con el ZIP de Windows.
