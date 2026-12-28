@@ -2,7 +2,7 @@
 
 **Arma, arranca y explora**
 
-Comienza el viaje en un Chevelet Corasa sin puertas. Recorre la carretera, busca repuestos y combina las piezas de veinte vehículos para mantener el tuyo en marcha. Puedes compartir la partida con hasta siete personas más.
+Comienza el viaje en un Chevelet Corasa sin puertas. Recorre la carretera, busca repuestos y combina las piezas de 39 vehículos para mantener el tuyo en marcha. Puedes compartir la partida con hasta siete personas más.
 
 ## Descargar y jugar en Windows x64
 
@@ -11,6 +11,73 @@ Comienza el viaje en un Chevelet Corasa sin puertas. Recorre la carretera, busca
 3. Inicia **PathCraftWatch.exe** y elige **Nuevo viaje**. Puedes escribir una semilla para repetir el recorrido.
 
 El juego usa Vulkan. La primera carga puede tardar mientras se preparan los recursos gráficos. Si necesitas mejorar el rendimiento, abre **Configuración → Gráficos**.
+
+## Novedades de la versión 0.5.17
+
+Estrenamos cuatro rostros y 50 peinados por personaje. Mejoramos el ajuste del pelo en sienes, orejas y nuca, el uso de gorros y el movimiento de los mechones largos. Renovamos las animaciones y ajustamos la estabilidad de los autos al acelerar. Para jugar juntos, usen la misma versión.
+
+## Novedades de la versión 0.5.16
+
+Rediseñamos los retrovisores de la Mechadaven Picala y mejoramos la visibilidad desde el asiento del conductor. Añadimos reflejos funcionales a los espejos de 17 vehículos y corregimos sus anclajes. El Perrati Forma conserva su configuración sin espejos ni luces.
+
+## Novedades de la versión 0.5.15
+
+Nuevo editor 3D de personajes con ropa, accesorios, tatuajes y conjuntos guardados. Mejoramos los paisajes, la iluminación y la carga de personajes en multijugador. Para jugar juntos, todos deben actualizar a la misma versión.
+
+## Novedades de la versión 0.5.14
+
+Añadimos 18 vehículos y mejoramos los acabados de las puertas y los capós. Mantén R al conducir para rebobinar hasta 15 segundos. En multijugador, los demás siguen jugando. Todos deben actualizar a la misma versión.
+
+## Novedades de la versión 0.5.13
+
+Corregimos la postura del conductor en los 21 vehículos para que las piernas no atraviesen el volante. Mejoramos el movimiento de las manos al girar, cambiar de marcha y usar el freno de mano, y el apoyo de los pies en los pedales. También mejoramos la tracción y el empuje al quedar atascado en bordes estrechos. Para jugar en multijugador, actualicen todos a la misma versión.
+
+## Novedades de la versión 0.5.12
+
+Corregimos la tracción de la Mechadaven Picala al circular por bordes estrechos como los de Manali-Leh. Ahora puedes levantarte con la micro inclinada y, si el pasillo está bloqueado y la micro casi detenida, salir por un lado con suelo firme. Para jugar en multijugador, actualicen todos a la misma versión.
+
+## Novedades de la versión 0.5.10
+
+Mejoramos la estabilidad de los 20 vehículos en curvas y cambios bruscos de dirección. Ajustamos la suspensión del Sasuki Nunuki y la respuesta de los neumáticos bajo carga para reducir los vuelcos a alta velocidad. Los neumáticos Drift conservan el deslizamiento trasero. Para jugar en multijugador, actualicen todos a la misma versión.
+
+## Novedades de la versión 0.5.9
+
+Nueva vulcanizadora en todos los talleres y vulcanizaciones. Lleva una rueda o un neumático en la mano y pulsa E para renovar el dibujo y dejarlo al 0 % de desgaste. Elige Original, Drift, Todo terreno o Carrera con vista previa 3D, precios y agarre diferenciados. La banda queda lisa al 80 % de desgaste. Usa /rueda en individual o como anfitrión para acceder al servicio a distancia con las mismas tarifas. En multijugador, actualicen todos a la misma versión.
+
+## Novedades de la versión 0.5.8
+
+Autoguardado opcional, desactivado por defecto. Guarda desde Esc o F5. Miniaturas de los mapas guardados, teletransporte con /tp km19 y hasta 10 kits de reparación. En conducción normal los neumáticos alcanzan el 80 % de desgaste a los 15 km y empiezan a perder agarre a partir de ese punto.
+
+## Novedades de la versión 0.5.7
+
+Nuevo diagnóstico de tirones. Usa /debug on para iniciar el registro local, /debug mark para señalar un incidente y /debug off para terminar. Consulta /debug status o abre los archivos con /debug folder. Disponible en individual, para anfitriones e invitados.
+
+## Novedades de la versión 0.5.6
+
+Migramos a Concept Engine con Vulkan. El primer inicio prepara las bibliotecas gráficas junto al juego y reinicia una vez. Mantén el actualizador en la carpeta. En Configuración → Imagen puedes elegir FSR, DLSS o DLAA según la GPU. Mejoramos la precarga de carretera a alta velocidad y las grietas en Manali-Leh. Recomendamos hasta seis jugadores. Las salas de siete y ocho siguen en pruebas y pueden presentar tirones.
+
+## Novedades de la versión 0.5.5
+
+Aumentamos un 30 % la amplitud del sonido de los motores de todos los vehículos.
+
+## Novedades de la versión 0.5.4
+
+correcciones menores
+
+## Novedades de la versión 0.5.3
+
+correcciones menores
+
+## Novedades de la versión 0.5.2
+
+- Nueva interfaz En ruta con menú 3D, taller, maletero, radio e indicadores para mandos Xbox y PS5.
+- Correcciones en los pilares del Pugati Byron y el parachoques delantero del MBV H149. Mejor integración de los escapes personalizados.
+- En el recinto militar puedes romper el perímetro y abrir el portón desde dentro.
+- Ajustes de rendimiento en la vegetación, la carga de vehículos y las partidas multijugador.
+
+**Para jugar juntos, el anfitrión y los invitados deben actualizar a la 0.5.2.**
+
+Actualiza desde **Versión** en el menú principal o descarga el ZIP de Windows x64 y extrae la carpeta completa. El archivo de fuentes de FFmpeg se ofrece por separado.
 
 ## Novedades de la versión 0.5.1
 
@@ -94,6 +161,7 @@ Actualicen el juego en todos los equipos antes de compartir una partida. El puer
 ## Novedades de la versión 0.4.2
 
 - El taller muestra todos los servicios del local y sus precios en una sola lista. Prueba la pintura en 3D, escribe colores HEX y guarda hasta ocho tonos propios. Elige entre 22 cláxones, con diez secuencias nuevas.
+- El super kit de reparación es un maletín negro y amarillo de un solo uso. Con el motor apagado y el auto detenido, sostenlo en las manos, apunta al auto y pulsa **R** para reparar todas las piezas montadas y los cristales.
 - Un kit recupera el motor incluso con un 100 % de daño. Si el radiador necesita atención, la inspección lo indica. Puedes montar piezas con el motor encendido. Mantén **E** durante 1,5 segundos para retirarlas.
 - Las salas ofrecen seis plazas por defecto. Puedes elegir tu nombre, identificar a tus compañeros a distancia y, si eres anfitrión, expulsar jugadores desde la pausa. Se ajustaron las cámaras de los invitados y los retrovisores.
 - El Paso del Cóndor aparece con menos frecuencia y tiene una calzada más estrecha. Se ajustaron el agarre de los neumáticos, los cambios de marcha, la niebla y las colisiones en carretera.
@@ -157,7 +225,7 @@ Mira el motor para ver qué pide y qué llevas en el depósito. Mantén **C** pa
 - Acércate al asiento y pulsa **T** para subir. Con **F** enciendes el vehículo y con **Espacio** sueltas o pones el freno de mano.
 - Acelera con **W**, frena con **S** y gira con **A** y **D**. **Mayús** sube de marcha, **Ctrl** reduce y **M** deja la caja en neutro. Con el auto detenido, **R** alterna entre primera y reversa.
 - Pulsa **L** para alternar las luces y **Z** para encender o apagar las intermitentes de emergencia. En las cuestas, elige una marcha baja antes de la bajada. Con la semilla `112358`, cerca del km 3,8 encontrarás el túnel Los Cóndores de 976 metros.
-- **C** cambia la cámara. Mantén el botón derecho para mirar alrededor en tercera persona. **E** te permite bajar, incluso en movimiento.
+- **C** cambia la cámara. En tercera persona, mueve el ratón para mirar alrededor. Mantén el botón derecho para fijar la cámara al auto. En cabina, el mismo botón amplía lo que estés mirando. **E** te permite bajar, incluso en movimiento.
 - A pie, apunta a una pieza y sigue las indicaciones en pantalla. En un taller, estaciona en la bahía y usa el tótem para ver los servicios y sus precios. Varían según el taller. En los de personalización puedes instalar uno de los 31 alerones.
 - Para empujar un vehículo atascado, suelta el freno de mano, baja y mantén **F** contra la carrocería. Si instalaste nitro, mantén **Alt izquierdo** al acelerar y repón la carga con una botella al detenerte. Tómala, apunta al auto y pulsa **E**.
 - Si llegas a 10 puntos de descanso puedes sufrir microsueños. Busca una cama, apunta al colchón y pulsa **E**. Elige de una a doce horas y revisa la hora de despertar antes de confirmar. En multijugador, todos deben aceptar el descanso para adelantar el reloj. Dormirse por agotamiento solo afecta al personaje cansado.
@@ -178,6 +246,12 @@ Si el router impide el acceso, el anfitrión puede comprobar el diagnóstico de 
 ## Actualizar
 
 Desde el menú principal, abre **Versión**. Cuando aparezca una versión posterior, elige **Descargar actualización** y después **Instalar y reiniciar**. Se comprueban la firma de la publicación y el contenido del ZIP antes de instalar. Los guardados y la configuración se conservan en el perfil de Windows.
+
+## Diagnóstico de tirones
+
+Abre la consola, escribe **/debug on** antes del recorrido y vuelve a jugar. Si notas un tirón, escribe **/debug mark** cuando puedas. El registro incluye los fotogramas anteriores y posteriores. Usa **/debug status** para consultar el contador, **/debug off** para cerrar el archivo y **/debug folder** para abrir la carpeta. Cada jugador activa su propio registro local. Si el problema ocurre en multijugador, resulta útil comparar los archivos de anfitrión e invitado del mismo recorrido.
+
+El CSV registra tiempos de fotograma, acciones de juego, posiciones, vehículo, carga de sectores y objetos, físicas, guardado, red y renderizado. Busca TIRON o MARCA en la columna evento. La columna indicio señala una posible causa, que hay que contrastar con los tiempos de los fotogramas cercanos. Cada sesión se limita a 64 MiB y se detiene al salir de la partida. No se envía automáticamente.
 
 ## Créditos
 
