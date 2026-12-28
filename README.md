@@ -12,9 +12,9 @@ Comienza el viaje en un Chevelet Corasa sin puertas. Recorre la carretera, busca
 
 El juego usa Vulkan. La primera carga puede tardar mientras se preparan los recursos gráficos. Si necesitas mejorar el rendimiento, abre **Configuración → Gráficos**.
 
-## Novedades de la versión 0.5.18
+## Novedades de la versión 0.5.19
 
-Unificamos barba y bigote en un catálogo de 120 opciones y mejoramos la unión de la barba con las patillas. Ajustamos flequillos, recogidos y puntas del pelo, corregimos marcas de la piel y mejoramos la musculatura, la ropa y las capuchas. El editor responde más rápido al cambiar de peinado o prenda. Para jugar juntos, usen la misma versión.
+Corregimos la unión del cuello y los hombros en los cuatro rostros. Las 71 poleras clásicas, deportivas y de catálogo ahora tienen más holgura, mangas con volumen, cuello y dobladillos definidos. Actualizamos las miniaturas del editor. Para jugar juntos, usen la misma versión.
 
 ## Novedades de la versión 0.5.17
 
