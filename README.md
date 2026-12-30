@@ -4,6 +4,10 @@
 
 Comienza el viaje en un Chevelet Corasa sin puertas. Recorre la carretera, busca repuestos y combina las piezas de 39 vehículos para mantener el tuyo en marcha. Puedes compartir la partida con hasta siete personas más.
 
+## Novedades de la versión 0.5.20
+
+Renovamos los motores de los 39 vehículos con OpenAI Sound. El sonido cambia con las revoluciones, el turbo y las mejoras del taller. Corregimos la recuperación de piezas al rebobinar y la interacción con capós y maleteros. Para jugar juntos, usen la misma versión.
+
 ## Descargar y jugar en Windows x64
 
 1. Descarga [PathCraftWatch-Windows-x64.zip](https://github.com/xonfirex1996/pathcraftwatch_release/releases/latest/download/PathCraftWatch-Windows-x64.zip) desde la [última publicación](https://github.com/xonfirex1996/pathcraftwatch_release/releases/latest).
