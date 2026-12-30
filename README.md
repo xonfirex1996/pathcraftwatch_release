@@ -4,6 +4,10 @@
 
 Comienza el viaje en un Chevelet Corasa sin puertas. Recorre la carretera, busca repuestos y combina las piezas de 39 vehículos para mantener el tuyo en marcha. Puedes compartir la partida con hasta siete personas más.
 
+## Novedades de la versión 0.5.21
+
+Ajustamos la vista en primera persona del Perrati Forma para que la ropa del piloto deje libre la pista. También mejoramos el encuadre del Byron, Rat, Corbata, Gamba, J7, Civil y Extremo. Para jugar juntos, usen la misma versión.
+
 ## Novedades de la versión 0.5.20
 
 Renovamos los motores de los 39 vehículos con OpenAI Sound. El sonido cambia con las revoluciones, el turbo y las mejoras del taller. Corregimos la recuperación de piezas al rebobinar y la interacción con capós y maleteros. Para jugar juntos, usen la misma versión.
