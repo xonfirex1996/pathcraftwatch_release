@@ -4,6 +4,10 @@
 
 Comienza el viaje en un Chevelet Corasa sin puertas. Recorre la carretera, busca repuestos y combina las piezas de 39 vehículos para mantener el tuyo en marcha. Puedes compartir la partida con hasta siete personas más.
 
+## Novedades de la versión 0.5.22
+
+Reducimos a la mitad la deformación visual en choques y mejoramos la recuperación de piezas al rebobinar. Añadimos patrulleros nocturnos, el rifle y nuevas zonas de botín. Optimizamos los espejos y las animaciones. Para jugar juntos, actualicen todos a la misma versión.
+
 ## Novedades de la versión 0.5.21
 
 Ajustamos la vista en primera persona del Perrati Forma para que la ropa del piloto deje libre la pista. También mejoramos el encuadre del Byron, Rat, Corbata, Gamba, J7, Civil y Extremo. Para jugar juntos, usen la misma versión.
