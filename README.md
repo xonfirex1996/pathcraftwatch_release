@@ -4,6 +4,10 @@
 
 Comienza el viaje en un Chevelet Corasa sin puertas. Recorre la carretera, busca repuestos y combina las piezas de 39 vehículos para mantener el tuyo en marcha. Puedes compartir la partida con hasta siete personas más.
 
+## Novedades de la versión 0.5.25
+
+Mantén L al conducir para hacer ráfagas de luces. Un toque corto sigue cambiando entre bajas, altas y apagadas. Mejoramos las vistas del taller y el contraste de las piezas oscuras. Corregimos el pintado del Youngjuan Extremo y otros vehículos. Para jugar juntos, actualicen todos a la misma versión.
+
 ## Novedades de la versión 0.5.24
 
 Añadimos el casino, el laboratorio de combustible y la búsqueda de botín en muebles. Mejoramos las zonas de la ruta y las animaciones. Usa /biomas y /zonas para ver destinos y /tp bioma selva o /tp loot casino para viajar. Para jugar juntos, actualicen todos a la misma versión.
